@@ -1,1 +1,1 @@
-javaScript exam for lofic building
+javaScript exam for logic building
